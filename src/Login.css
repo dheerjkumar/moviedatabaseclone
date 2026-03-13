@@ -1,0 +1,121 @@
+.login {
+  position: fixed;
+  inset: 0;
+  background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/24e4259c-0c36-4c56-b1f0-9c8ba17cc65c/a4a88601-6d18-4f1b-98ea-58aab6fa4106/IN-en-20240219-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.login__overlay {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at top, rgba(0, 0, 0, 0.7), #000);
+}
+
+.login__container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 360px;
+  padding: 40px 32px 32px;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 8px;
+  color: #fff;
+  box-shadow: 0 0 30px rgba(0, 0, 0, 0.7);
+}
+
+.login__toggle {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.login__toggleButton {
+  flex: 1;
+  padding: 8px 0;
+  border: none;
+  background: transparent;
+  color: #b3b3b3;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login__toggleButton--active {
+  color: #fff;
+  border-bottom: 2px solid #e50914;
+}
+
+.login__title {
+  margin: 0 0 24px 0;
+  font-size: 2rem;
+  font-weight: 700;
+}
+
+.login__input {
+  width: 100%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+  border: none;
+  background-color: #333;
+  color: #fff;
+  font-size: 0.95rem;
+}
+
+.login__input::placeholder {
+  color: #8c8c8c;
+}
+
+.login__error {
+  margin-bottom: 10px;
+  color: #ffa00a;
+  font-size: 0.85rem;
+}
+
+.login__button {
+  width: 100%;
+  padding: 12px 14px;
+  margin-top: 8px;
+  border-radius: 4px;
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.login__button--primary {
+  background-color: #e50914;
+  color: #fff;
+}
+
+.login__button--primary:hover {
+  background-color: #f6121d;
+}
+
+.login__button--secondary {
+  background-color: #333;
+  color: #fff;
+}
+
+.login__button--secondary:hover {
+  background-color: #444;
+}
+
+.login__note {
+  margin-top: 16px;
+  font-size: 0.8rem;
+  color: #b3b3b3;
+}
+
+@media (max-width: 600px) {
+  .login__container {
+    margin: 0 20px;
+    padding: 32px 24px 24px;
+  }
+}
+
